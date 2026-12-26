@@ -52,6 +52,7 @@ pip install -r requirements.txt
 python ask.py "split a shell command line into arguments safely"
 python evaluate.py
 uvicorn api:app          # then open http://localhost:8000/docs
+streamlit run app.py         # interactive demo
 pytest -q
 ```
 
