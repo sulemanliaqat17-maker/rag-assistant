@@ -1,0 +1,278 @@
+{
+ "answerable": [
+  [
+   "remove a whole directory tree and everything in it",
+   [
+    "shutil.rmtree"
+   ]
+  ],
+  [
+   "find out how much free disk space is left",
+   [
+    "shutil.disk_usage"
+   ]
+  ],
+  [
+   "split a shell command line into arguments safely",
+   [
+    "shlex.split"
+   ]
+  ],
+  [
+   "escape a string so it is safe in a shell command",
+   [
+    "shlex.quote"
+   ]
+  ],
+  [
+   "compare two digests without leaking timing information",
+   [
+    "hmac.compare_digest",
+    "secrets.compare_digest"
+   ]
+  ],
+  [
+   "generate a random URL-safe text string for a password reset link",
+   [
+    "secrets.token_urlsafe"
+   ]
+  ],
+  [
+   "find the n largest elements in a dataset",
+   [
+    "heapq.nlargest"
+   ]
+  ],
+  [
+   "merge several sorted inputs into one sorted output",
+   [
+    "heapq.merge"
+   ]
+  ],
+  [
+   "cache the results of a function so repeated calls are fast",
+   [
+    "functools.lru_cache",
+    "functools.cache"
+   ]
+  ],
+  [
+   "fix some arguments of a function in advance",
+   [
+    "functools.partial"
+   ]
+  ],
+  [
+   "convert a Python object to a JSON formatted string",
+   [
+    "json.dumps"
+   ]
+  ],
+  [
+   "read JSON from a file object",
+   [
+    "json.load"
+   ]
+  ],
+  [
+   "find close matches for a misspelled word",
+   [
+    "difflib.get_close_matches"
+   ]
+  ],
+  [
+   "wrap a long paragraph so every line fits a width",
+   [
+    "textwrap.wrap",
+    "textwrap.fill"
+   ]
+  ],
+  [
+   "remove common leading whitespace from every line",
+   [
+    "textwrap.dedent"
+   ]
+  ],
+  [
+   "calculate the middle value of numeric data",
+   [
+    "statistics.median"
+   ]
+  ],
+  [
+   "measure how two inputs are correlated",
+   [
+    "statistics.correlation"
+   ]
+  ],
+  [
+   "fit a straight line through data points",
+   [
+    "statistics.linear_regression"
+   ]
+  ],
+  [
+   "create a temporary directory that is deleted afterwards",
+   [
+    "tempfile.TemporaryDirectory"
+   ]
+  ],
+  [
+   "guess the type of a file from its name or URL",
+   [
+    "mimetypes.guess_type"
+   ]
+  ],
+  [
+   "break a URL into its components",
+   [
+    "urllib.parse.urlparse",
+    "urllib.parse.urlsplit"
+   ]
+  ],
+  [
+   "turn a dictionary into a URL query string",
+   [
+    "urllib.parse.urlencode"
+   ]
+  ],
+  [
+   "replace special characters in a URL with percent escapes",
+   [
+    "urllib.parse.quote"
+   ]
+  ],
+  [
+   "convert ampersand and angle brackets to safe HTML sequences",
+   [
+    "html.escape"
+   ]
+  ],
+  [
+   "make a deep copy of nested objects",
+   [
+    "copy.deepcopy"
+   ]
+  ],
+  [
+   "locate the insertion point to keep a list sorted",
+   [
+    "bisect.bisect_left",
+    "bisect.bisect_right",
+    "bisect.insort_left",
+    "bisect.insort_right",
+    "bisect.bisect",
+    "bisect.insort"
+   ]
+  ],
+  [
+   "count hashable items like a multiset",
+   [
+    "collections.Counter"
+   ]
+  ],
+  [
+   "dictionary that supplies missing values from a factory",
+   [
+    "collections.defaultdict"
+   ]
+  ],
+  [
+   "all possible orderings of elements from an iterable",
+   [
+    "itertools.permutations"
+   ]
+  ],
+  [
+   "successive overlapping pairs from an iterable",
+   [
+    "itertools.pairwise"
+   ]
+  ],
+  [
+   "greatest common divisor of integers",
+   [
+    "math.gcd"
+   ]
+  ],
+  [
+   "distance between two points",
+   [
+    "math.dist"
+   ]
+  ],
+  [
+   "pick several unique random elements without replacement",
+   [
+    "random.sample"
+   ]
+  ],
+  [
+   "shuffle a list in place",
+   [
+    "random.shuffle"
+   ]
+  ],
+  [
+   "suspend execution for a number of seconds",
+   [
+    "time.sleep"
+   ]
+  ],
+  [
+   "run a command and wait for it to complete",
+   [
+    "subprocess.run",
+    "subprocess.call"
+   ]
+  ],
+  [
+   "print a data structure in a readable way",
+   [
+    "pprint.pprint",
+    "pprint.pp",
+    "pprint.pformat"
+   ]
+  ],
+  [
+   "temporarily redirect standard output to another stream",
+   [
+    "contextlib.redirect_stdout"
+   ]
+  ],
+  [
+   "ignore specified exceptions inside a with block",
+   [
+    "contextlib.suppress"
+   ]
+  ],
+  [
+   "return the leap year status of a year",
+   [
+    "calendar.isleap"
+   ]
+  ]
+ ],
+ "unanswerable": [
+  "what is the capital of France",
+  "best recipe for chicken biryani",
+  "how do I train a neural network with dropout",
+  "who won the cricket world cup",
+  "book a flight to Karachi",
+  "symptoms of vitamin D deficiency",
+  "how do I deploy a Kubernetes cluster",
+  "translate good morning into Urdu",
+  "current price of gold",
+  "write a cover letter for a marketing job",
+  "how tall is Mount Everest",
+  "change a car tyre",
+  "best phone under 500 dollars",
+  "rules of badminton",
+  "how do vaccines work",
+  "history of the Mughal empire",
+  "how to grow tomatoes on a balcony",
+  "fix a leaking kitchen tap",
+  "what causes earthquakes",
+  "learn to play the guitar"
+ ]
+}
