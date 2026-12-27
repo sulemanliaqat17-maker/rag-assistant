@@ -13,6 +13,8 @@ $ python ask.py "best biryani recipe"
 I could not find this in the documentation.
 ```
 
+**[Try it live](https://sulemanliaqat17-maker-rag-assistant-app-jfvsg2.streamlit.app)**. If it is asleep, press the button and give it a minute to wake up.
+
 ## How it works
 
 ```mermaid
